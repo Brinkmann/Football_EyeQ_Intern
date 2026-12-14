@@ -1,6 +1,8 @@
 # Blind-Side Gate · First Pilot
 
-*Prepared 3 December 2026. Ready to run.*
+**Three written reviews completed, 3–7 December 2026.** Oliver asked us to keep V2 as reviewed and use fresh drills for the self-check comparison. The instructions below document the pilot procedure.
+
+[Oliver’s email feedback on V2](<03 Review Records/Oliver's Email Feedback on V2.md>) · [Pilot run record](<03 Review Records/Pilot Run Record.md>) · [Next evaluation](<../02 Self-Check vs Independent Review/README.md>)
 
 Use this pilot to see whether the review identifies specific defects, whether revision resolves them and whether it introduces new ones. **V0** is the original Claude draft. **V1** is the same drill revised after the V0 review. **V2** tests a repair check before the third independent review. Use these drafts for calibration and reserve a separate set of drills for the formal comparison of review procedures.
 

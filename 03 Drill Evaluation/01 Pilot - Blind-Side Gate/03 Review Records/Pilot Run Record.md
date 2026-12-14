@@ -24,6 +24,8 @@ Save each full review report in this folder. Add each result once its independen
 
 ## Open verification
 
+These questions were open after V1. [Oliver’s reply after V2](<Oliver's Email Feedback on V2.md>) clarified the comparison set and the permitted decision themes. The original review results below remain unchanged.
+
 - **C3 catalogue distinction.** Obtain the current plastic-cone project catalogue, including drill IDs and enough detail to compare the closest entry's scanning element, category, decision and resulting action. [Rubric v0.1](<../01 Review Inputs/Football EyeQ Plastic-Cone Drill Review Rubric v0.1.md>)
 - **Decision theme (rules 49, 59 and 61).** The receiver chooses which outlet to pass to. The permitted labels are Pass or Dribble, Attack or Hold, and Shoot or Pass. Ask Oliver whether choosing an open passing outlet has an approved label and confirm its exact wording. V1 carries a blank `decisionTheme`, so the metadata acceptance check is open. [Standards v1.1](<../01 Review Inputs/03_Football_EyeQ_Plastic_Drill_Generation_Standards_v1.1.md>)
 
@@ -73,6 +75,8 @@ Defect numbers refer to each report's numbered findings. Eleven of the 15 V0 iss
 Five of the 11 numerical scores rose, five stayed the same and A2 moved from 10 to 9 with no change requested. All nine numerical criteria outside D2 and D3 now meet the 9–10 threshold. The independent review corroborated the author-side check at the level of the four repairs. The briefing estimate of 41–53 seconds is based on roughly 100–110 words at 125–145 words per minute with positions indicated. The review used textual evidence for timing and did not measure it on the pitch. [V2 revision notes](<V2 Revision Notes.md>) · [V2 review](<V2 Review Report.md>)
 
 ## Oliver's follow-up on V2
+
+[Oliver’s email feedback on the pilot report and V2](<Oliver's Email Feedback on V2.md>) preserves his six points and links the five proposed problems to the next evaluation.
 
 Oliver judged that a parent coach could not run V2 as written. He singled out the rules in Execution step 7 and the rotation through seven roles as too much to explain to players in under a minute. The AI reviewer scored B1 at 9 and estimated 41–53 seconds from a shortened spoken example. Oliver's judgement gives a concrete disagreement about what the coach must be able to explain before play. The existing time figure remains a written estimate. [B1 assessment](<V2 Review Report.md#3-criterion-judgements>)
 
