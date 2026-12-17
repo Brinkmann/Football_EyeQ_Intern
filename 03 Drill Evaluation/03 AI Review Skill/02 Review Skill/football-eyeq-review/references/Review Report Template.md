@@ -22,7 +22,8 @@ Use one row per root cause, ordered by impact. Refer to the same ID wherever it 
 
 ## Evidence for this version
 
-- **Round** · start, normal finish, interruption, retrieval, next feed and rotation.
+- **Layout** · state the end and corner names found for rule 28, including any missing names. Separate formal naming from whether players can find their positions.
+- **Round** · trace the same players through the start, finish, interruption, retrieval, next feed and handover. At the scoring instant, name all applicable triggers and cite the rule that settles the outcome or identify the missing priority.
 - **Scan** · cue becoming readable, look and action. State what happens with a shortcut, a correct guess, a technical miss and a change of pressure.
 - **B1** · setup feasibility, essential briefing, time estimate with assumptions, coverage of the handover and interruption, and any retell result or limit. Identify any instruction omitted to save time.
 - **Record** · model and settings if known, rubric and reference versions actually used, unavailable evidence and untested assumptions. Label simulations and measurements accurately.

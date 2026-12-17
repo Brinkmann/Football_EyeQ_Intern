@@ -43,3 +43,9 @@ For each code, report original drafts with a confirmed occurrence divided by eli
 | Essential rules overload the opening briefing | CL-01 | S2 | Players cannot start and continue reliably after a short explanation. |
 
 Revisit these bands when the coach judges new drafts. For each disagreement, distinguish a missed mechanism, an unsupported warning, a severity difference and a mistaken repair. When a confirmed incident becomes a calibration example, reserve a different drill family for testing the change. An improvement on familiar material is useful for regression checks.
+
+## Skill development check · 18 December 2026
+
+Two independent read-only checks used the historic Blind-Side Gate V1, with the catalogue withheld. The first identified the empty decision theme and missing corner names but accepted the drill for coaching. It missed the overlap between a qualifying pass and the ball-out instruction. After adding an explicit check for simultaneous triggers and following individual players through a handover, the second review caught that overlap and the ambiguous rotation. It omitted the naming issue. The report now asks for the actual names under rule 28.
+
+These observations motivated changes to the checks. They do not establish a detection rate or the effect of any one change. The final naming prompt still needs independent evaluation. The original V1 report and drill have been preserved.
