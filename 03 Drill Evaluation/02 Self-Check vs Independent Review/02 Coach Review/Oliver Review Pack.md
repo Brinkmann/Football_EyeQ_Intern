@@ -21,7 +21,7 @@ Three groups of four play at once. The defender moves as the pass leaves the fee
 | Variation and location | Change from PC-101 | Concern from your email |
 | --- | --- | --- |
 | [PC-104](<../01 Draft Drills/PC-104.md>)<br>Execution 4 | All three areas remain. Eight wait while four take turns as striker in one area. | **3** · Most players stand idle. |
-| [PC-108](<../01 Draft Drills/PC-108.md>)<br>Scanning Element, Execution 1–2 | The defender starts moving only as the ball nears the striker’s foot. The call is still due before contact. | **2** · Too late to look, decide and control. |
+| [PC-108](<../01 Draft Drills/PC-108.md>)<br>Scanning Element, Execution 1–2 | The defender starts moving only as the ball nears the striker’s foot. The call is still due before contact. | **2** · When the striker looks back, the defender has not yet moved towards either marker. The striker can only guess whether the defender will cover the shot or the pass. |
 | [PC-107](<../01 Draft Drills/PC-107.md>)<br>Setup, Execution 1–5 | The shooter must dribble across a new line. The runner must come back to receive on the feed side. A defender winning a loose ball before a shot can score by passing to the feeder. Both attackers can intercept. | **4** · Can a parent coach explain play and rotation in under a minute? |
 
 ## [Base PC-105 · Break or Keep After the Regain](<../01 Draft Drills/PC-105.md>)
@@ -31,7 +31,7 @@ The receiver looks back and calls the bib colour before the first touch. Red let
 | Variation and location | Change from PC-105 | Concern from your email |
 | --- | --- | --- |
 | [PC-103](<../01 Draft Drills/PC-103.md>)<br>Scanning Element, Execution 1–3 | The defender can press anywhere. Red requires a forward first touch and solo carry. Blue requires a return pass on the second touch, even with space ahead. | **5** · Colour replaces the football decision. |
-| [PC-110a](<../01 Draft Drills/PC-110.md>)<br>Scanning Element, Execution 1–2 | The bib appears as the ball comes within reach or just before contact. The call is still due before contact. | **2** · Which timing, if either, leaves too little time to look and control? |
+| [PC-110a](<../01 Draft Drills/PC-110.md>)<br>Scanning Element, Execution 1–2 | The bib appears as the ball comes within reach or just before contact. The call is still due before contact. | **2** · With either timing, the coach has not yet shown the bib when the receiver looks back. The receiver can only guess the colour. |
 | [PC-110b](<../01 Draft Drills/PC-110.md>)<br>Execution 5–7 | Rotate normally after a scoring carry or a defender win on or beyond halfway. Reverse after a scoring return or a win in the near half. Keep roles after one scoreless round and rotate normally after two. | **4** · Can a parent coach explain the restarts in under a minute? |
 | [PC-110c](<../01 Draft Drills/PC-110.md>)<br>Scanning Element, Execution 2–3 | PC-103’s compulsory red carry and blue return still apply. | **5** · Colour dictates the action. |
 

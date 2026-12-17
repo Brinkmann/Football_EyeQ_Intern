@@ -32,14 +32,14 @@ For a variation, **Change** confirms the specific problem only when the reason m
 | PC-109a | PC-106 | Same shortcut with a single working group | Pending | |
 | PC-109b | PC-106 | Eight wait through four rounds | Pending | |
 | PC-104 | PC-101 | Eight wait despite three available areas | Pending | |
-| PC-108 | PC-101 | Defender moves too late to read, call and control | Pending | |
+| PC-108 | PC-101 | The defender has not moved when the striker scans, so the striker can only guess which route will be covered. | Pending | |
 | PC-107 | PC-101 | Opening briefing exceeds one minute | Pending | |
 | PC-103 | PC-105 | Colour dictates the action | Pending | |
-| PC-110a | PC-105 | Late bib reveal. Record which timings fail. | Pending | |
+| PC-110a | PC-105 | With either timing, the coach has not shown the bib when the receiver scans, so the receiver can only guess the colour. | Pending | |
 | PC-110b | PC-105 | Outcome-dependent restarts make the briefing too long | Pending | |
 | PC-110c | PC-105 | Colour still dictates the action | Pending | |
 
-Letters identify separate judgements on the same submitted file. Each confirmed mechanism counts once. If only one reveal time fails in PC-110a, resolve the scope of that judgement before counting the target.
+Letters identify separate judgements on the same submitted file. Each confirmed mechanism counts once. In PC-110a, showing the bib as the ball comes within reach or just before contact creates the same problem. Count both timings as one target.
 
 ### Arthur's follow-up notes
 
