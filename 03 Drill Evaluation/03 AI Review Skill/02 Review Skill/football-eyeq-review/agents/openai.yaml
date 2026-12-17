@@ -1,0 +1,4 @@
+interface:
+  display_name: "Football EyeQ Drill Review"
+  short_description: "Check scanning drills and explain practical fixes"
+  default_prompt: "Use $football-eyeq-review to assess this Plastic Cones drill as written and suggest the smallest useful corrections."
