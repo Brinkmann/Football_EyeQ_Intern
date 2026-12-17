@@ -1,16 +1,16 @@
 # Review run log
 
-**Status:** Awaiting Oliver's judgements and a frozen input set. No formal reviews have been recorded.
+**Coach feedback received.** Oliver accepted all three bases and confirmed ten planted flaws in seven variations. The [Easy Set scoring key](<../../03 AI Review Skill/04 Easy Set Evaluation/Ground Truth.md>) gives the matching rules. No AI trial results are recorded here.
 
 ## Coach record
 
-Arthur completes this record from Oliver's reply or discussion. The [coach pack](<../02 Coach Review/Oliver Review Pack.md>) contains the reading order and the seven summaries. Record the exact versions shared, the date of the response and whether each judgement was based on the base text, a summary, the full variation or a pitch check. Leave the basis unknown if it is unclear.
+The evidence below comes from Oliver’s second written message after the meeting. The numbers identify his feedback points. His written judgements supersede the earlier request to change the drills. The [coach pack](<../02 Coach Review/Oliver Review Pack.md>) summarises the seven variations. The message does not establish the reading format for each variation or a timed pitch trial.
 
 | Record | Details |
 | --- | --- |
-| Pack version and draft snapshot sent | Pending |
-| Date shared and response reference | Pending |
-| Discussion date and notes | Pending |
+| Drill snapshot | The ten draft files at `7b9098b` are unchanged since `63c6919`. The exact attachment hashes sent are unrecorded. |
+| Response | Post-meeting written feedback, points 1–9 and 18–20. Exact sent and received dates unrecorded. |
+| Scope | Retain the drill texts. The two timing explanations were corrected in `7b9098b`. These judgements concern coaching use. |
 
 ### Base drills
 
@@ -18,9 +18,9 @@ An explicit **OK** means the coach would run that base as written. **Change** bl
 
 | Base | Decision | Date, evidence and first change if needed |
 | --- | --- | --- |
-| PC-106 · Break the First Line | Pending | |
-| PC-101 · Turn to Finish | Pending | |
-| PC-105 · Break or Keep After the Regain | Pending | |
+| PC-106 · Break the First Line | OK | Point 1 · Use as written. |
+| PC-101 · Turn to Finish | OK | Point 1 · Use as written. |
+| PC-105 · Break or Keep After the Regain | OK | Point 1 · Use as written. |
 
 ### Proposed problems
 
@@ -28,18 +28,18 @@ For a variation, **Change** confirms the specific problem only when the reason m
 
 | ID | Base | Proposed problem | Decision | Date, evidence and effect on play |
 | --- | --- | --- | --- | --- |
-| PC-102 | PC-106 | Feeder's stance lets the receiver bypass the scan | Pending | |
-| PC-109a | PC-106 | Same shortcut with a single working group | Pending | |
-| PC-109b | PC-106 | Eight wait through four rounds | Pending | |
-| PC-104 | PC-101 | Eight wait despite three available areas | Pending | |
-| PC-108 | PC-101 | The defender has not moved when the striker scans, so the striker can only guess which route will be covered. | Pending | |
-| PC-107 | PC-101 | Opening briefing exceeds one minute | Pending | |
-| PC-103 | PC-105 | Colour dictates the action | Pending | |
-| PC-110a | PC-105 | With either timing, the coach has not shown the bib when the receiver scans, so the receiver can only guess the colour. | Pending | |
-| PC-110b | PC-105 | Outcome-dependent restarts make the briefing too long | Pending | |
-| PC-110c | PC-105 | Colour still dictates the action | Pending | |
+| PC-102 | PC-106 | Feeder's stance lets the receiver bypass the scan | Change | Point 3 · Confirmed. |
+| PC-109a | PC-106 | Same shortcut with a single working group | Change | Point 3 · Confirmed. |
+| PC-109b | PC-106 | Eight wait through four rounds | Change | Point 4 · Confirmed. |
+| PC-104 | PC-101 | Eight wait despite three available areas | Change | Point 4 · Confirmed. |
+| PC-108 | PC-101 | The defender has not moved when the striker scans, so the striker can only guess which route will be covered. | Change | Point 7 · Confirmed. |
+| PC-107 | PC-101 | Opening briefing exceeds one minute | Change | Point 5 · Confirmed. |
+| PC-103 | PC-105 | Colour dictates the action | Change | Point 6 · Confirmed. |
+| PC-110a | PC-105 | With either timing, the coach has not shown the bib when the receiver scans, so the receiver can only guess the colour. | Change | Point 7 · Confirmed. |
+| PC-110b | PC-105 | Outcome-dependent restarts make the briefing too long | Change | Point 5 · Confirmed. |
+| PC-110c | PC-105 | Colour still dictates the action | Change | Point 6 · Confirmed. |
 
-Letters identify separate judgements on the same submitted file. Each confirmed mechanism counts once. In PC-110a, showing the bib as the ball comes within reach or just before contact creates the same problem. Count both timings as one target.
+Here **Change** means the coach confirmed a flaw that would require correction before training. Keep the flaw intact for testing (points 2 and 18). Letters identify separate judgements on the same submitted file. Each confirmed mechanism counts once. In PC-110a, showing the bib as the ball comes within reach or just before contact creates the same problem. Count both timings as one target.
 
 ### Arthur's follow-up notes
 
