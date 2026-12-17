@@ -26,7 +26,7 @@ The rule numbers refer to the Plastic Drill Generation Standards v1.1. The crite
 
 | Code and concern | Check and boundary | Smallest useful change |
 | --- | --- | --- |
-| **FL-01 · Incompatible outcomes** · A3, rules 22, 24, 27 | Can the same event both score and cancel the point? A restart after a valid score is fine if the point stands. | State which outcome takes precedence and whether the attempt counts. |
+| **FL-01 · Incompatible outcomes** · A3, rules 22, 24, 27 | Apply every success, failure and reset clause to the same instant. If different calls or awards apply, find the words that settle which one(s) to use. Silence about cancellation leaves a conflict open when the scorer could reasonably give two different rulings. A common restart that clearly preserves the score is fine. | State which outcome takes precedence and whether the attempt counts. |
 | **FL-02 · No way to restart** · A3, rules 17, 22, 27 | Play out a likely interruption. Can the group continue without inventing a consequential rule? An existing general reset may already cover it. | Give one reusable rule for the next ball and who starts. |
 | **MT-01 · Required metadata missing** · D2, rules 46–61 | Check the closing block for absent or empty required fields. Check any conditions on the field before flagging it. | Fill the gap from the drill text using an allowed value. |
 | **MT-02 · Misleading tag or no truthful value** · D3, rules 47–59 | Compare the tag with what players actually do. If no permitted value fits, record the vocabulary gap once, including any resulting blank field under D2. | Use a truthful permitted value if available. Otherwise flag the gap for a catalogue decision. |
