@@ -6,10 +6,11 @@ Can an AI identify the same reason a coach would change a drill, and suggest a r
 
 | I want to… | Start here |
 | --- | --- |
+| Read the Easy Set findings | [Results and discussion](<04 Easy Set Evaluation/README.md>) · [Paired evidence](<04 Easy Set Evaluation/Results/pilot-01.md>) |
 | Review a new drill | [Skill instructions](<02 Review Skill/football-eyeq-review/SKILL.md>) · [Report](<02 Review Skill/football-eyeq-review/references/Review Report Template.md>) |
 | Understand a judgement | [14 criteria](<01 Review Standards/Drill Review Rubric v0.2.md>) · [Severity and decision rules](<01 Review Standards/Severity and Decision Rules.md>) |
 | Try a repair on a copy | [Revision workflow](<02 Review Skill/football-eyeq-review/references/Review Workflow.md>) |
-| Run the comparison in fresh chats | [Easy Set protocol](<04 Easy Set Evaluation/Test Protocol.md>) · [Scoring and results](<04 Easy Set Evaluation/Results/README.md>) |
+| Check how the pilot was run | [Collection protocol v1](<04 Easy Set Evaluation/Test Protocol.md>) · [AI scoring amendment v1.1](<04 Easy Set Evaluation/AI Scoring Protocol.md>) |
 | Plan the next study | [Revisions, diagnostic agents and unseen drills](<05 Follow-up Studies.md>) |
 
 ## Review one new drill
@@ -31,15 +32,17 @@ For an actual revision request, ask for **Review and Revise on a copy**. The rev
 
 ## Run the Easy Set separately
 
-From this folder, prepare the 20 single-message tasks once.
+The [first comparison](<04 Easy Set Evaluation/README.md>) finished on 21 December 2026. The original protocol and scoring guide retain their pre-collection wording as part of the frozen input record. The AI scoring amendment documents how the 20 reports were graded.
+
+For a separate run, choose an unused name in place of `new-run`. From this folder, prepare the 20 single-message tasks once.
 
 ```sh
 cd "04 Easy Set Evaluation"
 python3 -m unittest -v test_prepare
-python3 prepare.py pilot-01
+python3 prepare.py new-run
 ```
 
-Open `Local runs/pilot-01/Start here.md`. Use one clean chat per message, with no access to the project, prior conversations, skill or answer key. Keep model and settings fixed. Preserve the first response. Only the second block adds the ten coaching criteria. The project is ready for collection. No Easy Set model responses or results are included.
+Open `Local runs/new-run/Start here.md` under the chosen name. Use one clean chat per message, with no access to the project, prior conversations, skill, results or answer key. Keep model and settings fixed. Preserve the first response. Only the second block adds the ten coaching criteria. The full reports and session records stay local.
 
 **Scorer materials contain answers.** Use the [coach record](<../02 Self-Check vs Independent Review/03 Review Outputs/Run Log.md#coach-record>), [scoring key](<04 Easy Set Evaluation/Ground Truth.md>) and [calibration examples](<03 Defect Library/Calibration Examples.md>) outside the review environment. The ten original drafts remain in their existing folder. Deliberately planted cases measure calibration. Oliver's unseen generator drafts will test agreement on new examples.
 

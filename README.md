@@ -2,15 +2,15 @@
 
 The current project develops an AI method for checking a football scanning drill. The reviewer judges whether a coach can run it, identifies the cause of each problem and suggests the simplest effective repair. A separate decision covers publication requirements.
 
-**[AI Review Skill](<03 Drill Evaluation/03 AI Review Skill/README.md>)** · [Rubric v0.2](<03 Drill Evaluation/03 AI Review Skill/01 Review Standards/Drill Review Rubric v0.2.md>) · [Easy Set protocol](<03 Drill Evaluation/03 AI Review Skill/04 Easy Set Evaluation/Test Protocol.md>)
+**[Easy Set results and discussion](<03 Drill Evaluation/03 AI Review Skill/04 Easy Set Evaluation/README.md>)** · [AI Review Skill](<03 Drill Evaluation/03 AI Review Skill/README.md>) · [Rubric v0.2](<03 Drill Evaluation/03 AI Review Skill/01 Review Standards/Drill Review Rubric v0.2.md>)
 
 ## Project progress
 
-### Current study · 18 December 2026
+### Easy Set pilot completed · 21 December 2026
 
-Oliver confirmed three clean drills and ten planted flaws across seven variations. Keep all ten texts unchanged. The first comparison uses 20 isolated first reports, one per drill without explicit criteria and one with the same ten coaching criteria. The inputs and scoring sheets are ready. Formal collection has not started.
+Across 20 first reviews of the same ten drills, the AI fully explained **5/10 known problems without the coaching criteria and 8/10 with them**. Agreement with Oliver on whether to use the whole drill fell from **10/10 to 8/10**. The three gains came in drills both reviews rejected. The two changed verdicts concerned different drills.
 
-For a new drill, [use the full reviewer](<03 Drill Evaluation/03 AI Review Skill/02 Review Skill/football-eyeq-review/SKILL.md>). For the paired study, [prepare the isolated messages](<03 Drill Evaluation/03 AI Review Skill/README.md#run-the-easy-set-separately>). Keep the repository and coach's answers out of the review chats. [Follow-up studies](<03 Drill Evaluation/03 AI Review Skill/05 Follow-up Studies.md>) cover repair quality and agreement with Oliver on unseen drafts.
+Read the [case analysis and three open questions](<03 Drill Evaluation/03 AI Review Skill/04 Easy Set Evaluation/README.md>) or check the [paired results and AI scoring](<03 Drill Evaluation/03 AI Review Skill/04 Easy Set Evaluation/Results/pilot-01.md>). This pilot tested the ten coaching criteria in isolation. The [full reviewer](<03 Drill Evaluation/03 AI Review Skill/02 Review Skill/football-eyeq-review/SKILL.md>) also includes severity and decision rules. [Follow-up studies](<03 Drill Evaluation/03 AI Review Skill/05 Follow-up Studies.md>) cover repair quality and agreement with Oliver on unseen drafts.
 
 ### Blind-Side Gate pilot
 
