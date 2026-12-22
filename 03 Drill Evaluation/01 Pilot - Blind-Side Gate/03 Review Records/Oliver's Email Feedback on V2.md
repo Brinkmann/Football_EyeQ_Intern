@@ -51,7 +51,7 @@ The [coach review pack](<../../02 Self-Check vs Independent Review/02 Coach Revi
 | Proposed problem in the new drills | Single change | Combined changes |
 | --- | --- | --- |
 | 1. The feeder’s stance gives away the answer without a scan. | PC-102 | PC-109a |
-| 2. The cue arrives too late to look, decide and control the ball. | PC-108 | PC-110a |
+| 2. Oliver later clarified that the player can only guess because the cue is not yet visible when they scan. | PC-108 | PC-110a (both timings) |
 | 3. Most players wait while a few take part. | PC-104 | PC-109b |
 | 4. A parent coach cannot explain the drill in under a minute. | PC-107 | PC-110b |
 | 5. Colour dictates the action and removes the football decision. | PC-103 | PC-110c |

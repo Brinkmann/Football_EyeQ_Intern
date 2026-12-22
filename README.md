@@ -1,12 +1,20 @@
 # Football EyeQ · Can AI Check Its Own Work?
 
-Can an AI that writes a football scanning drill spot the problems that would stop a coach from running it? For example, could a player score without ever looking over their shoulder?
+The current project develops an AI method for checking a football scanning drill. The reviewer judges whether a coach can run it, identifies the cause of each problem and suggests the simplest effective repair. A separate decision covers publication requirements.
 
-This project compares the generator’s first self-check with an independent review of the same draft. A separate blind test measures whether reviewers can detect specific problems confirmed by a coach.
-
-**[Current evaluation](<03 Drill Evaluation/02 Self-Check vs Independent Review/README.md>)** · [Coach review](<03 Drill Evaluation/02 Self-Check vs Independent Review/02 Coach Review/Oliver Review Pack.md>) · [Run log](<03 Drill Evaluation/02 Self-Check vs Independent Review/03 Review Outputs/Run Log.md>)
+**[Easy Set results and discussion](<03 Drill Evaluation/03 AI Review Skill/04 Easy Set Evaluation/README.md>)** · [AI Review Skill](<03 Drill Evaluation/03 AI Review Skill/README.md>) · [Rubric v0.2](<03 Drill Evaluation/03 AI Review Skill/01 Review Standards/Drill Review Rubric v0.2.md>)
 
 ## Project progress
+
+### Easy Set pilot completed · 21 December 2026
+
+Across 20 first reviews of the same ten drills, the AI fully explained **5/10 known problems without the coaching criteria and 8/10 with them**. Agreement with Oliver on whether to use the whole drill fell from **10/10 to 8/10**. The three gains came in drills both reviews rejected. The two changed verdicts concerned different drills.
+
+All ten drills were for U11–U14. The pilot tested the ten coaching criteria in isolation. The [full reviewer](<03 Drill Evaluation/03 AI Review Skill/02 Review Skill/football-eyeq-review/SKILL.md>) also includes severity and decision rules. Read the [case analysis and three open questions](<03 Drill Evaluation/03 AI Review Skill/04 Easy Set Evaluation/README.md>) or check the [paired results and AI scoring](<03 Drill Evaluation/03 AI Review Skill/04 Easy Set Evaluation/Results/pilot-01.md>).
+
+### Proposed next test · Unseen generator drafts
+
+The [follow-up plan](<03 Drill Evaluation/03 AI Review Skill/05 Follow-up Studies.md>) uses the Easy Set to refine the reviewer before testing a fixed version on Oliver’s Hard Set of rejected drafts and a selection of drafts he accepts. We will compare decisions and reasons separately, looking for ways players can bypass a scan and rules that a parent coach would struggle to explain.
 
 ### Blind-Side Gate pilot
 
@@ -16,18 +24,9 @@ Using a shortened script, the AI estimated that the opening briefing would take 
 
 [Pilot report](<03 Drill Evaluation/Blind-Side Gate Pilot Report.md>) · [Review records and coach feedback](<03 Drill Evaluation/01 Pilot - Blind-Side Gate/03 Review Records/Pilot Run Record.md>)
 
-### Self-check vs independent review
+### Earlier self-check design and original drills
 
-**14 December 2026** · Ten candidate drills await coach review. The test versions have yet to be finalised. No formal results have been recorded.
-
-| Test | Design | What we measure |
-| --- | --- | --- |
-| Self-check comparison | Ask the generator to review its draft in the original chat. Give an independent reviewer the same unedited draft and review prompt in a fresh chat. | Compare the first reports to see which problems each reviewer finds, misses or flags incorrectly. |
-| Blind test | Use three base drills, five variants with one intended fault each and two variants with multiple intended faults. | Count how often reviewers detect each coach-confirmed issue, both alone and in combination. |
-
-For each blind review, supply only the assigned drill, the shared prompt and the permitted references. Keep coach feedback, related drafts and other reports out of the reviewer’s workspace.
-
-[Test protocol](<03 Drill Evaluation/02 Self-Check vs Independent Review/Test Protocol.md>) · [Review prompt](<03 Drill Evaluation/02 Self-Check vs Independent Review/Review Prompt.md>) · [Review and revision workflow](<03 Drill Evaluation/Football EyeQ Drill Review and Revision Workflow.md>)
+The [earlier protocol](<03 Drill Evaluation/02 Self-Check vs Independent Review/Test Protocol.md>) compares a generator's self-check with an independent review. Its [original drills](<03 Drill Evaluation/02 Self-Check vs Independent Review/01 Draft Drills>) supply the current Easy Set. The [coach record](<03 Drill Evaluation/02 Self-Check vs Independent Review/03 Review Outputs/Run Log.md#coach-record>) and [coach pack](<03 Drill Evaluation/02 Self-Check vs Independent Review/02 Coach Review/Oliver Review Pack.md>) contain answers for the evaluator.
 
 ## Repository guide
 

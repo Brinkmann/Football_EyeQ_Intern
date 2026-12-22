@@ -1,6 +1,6 @@
 # Self-check and independent review protocol
 
-**Status:** Draft for calibration. The coach has yet to confirm the candidate texts. Freeze the method and the accepted texts before collecting formal results.
+**Historical design.** The [coach record](<03 Review Outputs/Run Log.md#coach-record>) now includes the written judgements. The self-check comparison below is a separate experiment from testing the effect of supplying criteria.
 
 ## Question and scope
 

@@ -1,8 +1,6 @@
 # Self-check vs independent review
 
-**For Oliver · [Start the coach review](<02 Coach Review/Oliver Review Pack.md>)**
-
-Please read the three base drills linked in the pack. The tables show where each variation changes the drill and which of your five concerns it tests. All seven full variations are available for reference. A short reply grouping similar judgements is enough.
+**Earlier experiment design · source of the ten test drills.** Oliver confirmed the three bases and all ten proposed flaws in the [coach record](<03 Review Outputs/Run Log.md#coach-record>). The [coach pack](<02 Coach Review/Oliver Review Pack.md>) and [Easy Set scoring key](<../03 AI Review Skill/04 Easy Set Evaluation/Ground Truth.md>) contain answers. Keep both outside review sessions.
 
 ## Research question
 
@@ -12,8 +10,8 @@ Can we trust a generator to recognise problems in its own football drills? We wi
 
 | Material | Use |
 | --- | --- |
-| [Ten candidate drills](<01 Draft Drills>) | Three bases, five single changes and two combinations prepared in Codex for the blind test. |
-| [Coach record](<03 Review Outputs/Run Log.md#coach-record>) | Record three base decisions, ten judgements on proposed problems and any follow-up needed. These decisions are pending. |
+| [Ten original drills](<01 Draft Drills>) | Three bases, five single changes and two combinations prepared in Codex for the blind test. |
+| [Coach record](<03 Review Outputs/Run Log.md#coach-record>) | Three base decisions, ten confirmed problems and separate follow-up questions. |
 | [Test protocol](<Test Protocol.md>) | Confirm the cases, freeze versions and prepare isolated reviews. |
 | [Common review prompt](<Review Prompt.md>) | Give both reviewers the same instructions and reference material. |
 | [Run log](<03 Review Outputs/Run Log.md#before-the-run>) | Record inputs and first reports, then count detections, misses, faulty drafts passed and false alarms. No formal reviews have been recorded. |
