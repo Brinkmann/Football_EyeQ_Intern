@@ -10,7 +10,11 @@ The current project develops an AI method for checking a football scanning drill
 
 Across 20 first reviews of the same ten drills, the AI fully explained **5/10 known problems without the coaching criteria and 8/10 with them**. Agreement with Oliver on whether to use the whole drill fell from **10/10 to 8/10**. The three gains came in drills both reviews rejected. The two changed verdicts concerned different drills.
 
-Read the [case analysis and three open questions](<03 Drill Evaluation/03 AI Review Skill/04 Easy Set Evaluation/README.md>) or check the [paired results and AI scoring](<03 Drill Evaluation/03 AI Review Skill/04 Easy Set Evaluation/Results/pilot-01.md>). This pilot tested the ten coaching criteria in isolation. The [full reviewer](<03 Drill Evaluation/03 AI Review Skill/02 Review Skill/football-eyeq-review/SKILL.md>) also includes severity and decision rules. [Follow-up studies](<03 Drill Evaluation/03 AI Review Skill/05 Follow-up Studies.md>) cover repair quality and agreement with Oliver on unseen drafts.
+All ten drills were for U11–U14. The pilot tested the ten coaching criteria in isolation. The [full reviewer](<03 Drill Evaluation/03 AI Review Skill/02 Review Skill/football-eyeq-review/SKILL.md>) also includes severity and decision rules. Read the [case analysis and three open questions](<03 Drill Evaluation/03 AI Review Skill/04 Easy Set Evaluation/README.md>) or check the [paired results and AI scoring](<03 Drill Evaluation/03 AI Review Skill/04 Easy Set Evaluation/Results/pilot-01.md>).
+
+### Proposed next test · Unseen generator drafts
+
+The [follow-up plan](<03 Drill Evaluation/03 AI Review Skill/05 Follow-up Studies.md>) uses the Easy Set to refine the reviewer before testing a fixed version on Oliver’s Hard Set of rejected drafts and a selection of drafts he accepts. We will compare decisions and reasons separately, looking for ways players can bypass a scan and rules that a parent coach would struggle to explain.
 
 ### Blind-Side Gate pilot
 

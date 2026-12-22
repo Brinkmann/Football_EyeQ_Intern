@@ -65,8 +65,14 @@ Consider a blue bib and an open route forward. Can the receiver attack and score
 
 ## Three questions for discussion
 
-1. **Required change or optional clarification?** What evidence shows that a coach must invent a rule before play can continue?
-2. **Can players follow a short briefing?** After a first-time parent coach explains the drill in under a minute, can a player say when to continue, replay or rotate?
-3. **Who makes the tactical choice?** With the cue held constant, can a change in space or pressure still change the decision the drill is meant to teach?
+1. **A3 · Required change or optional clarification?** In PC-101, no rule ends the round after a misplaced pass stops inside the area. In [Blind-Side Gate V1](<../../01 Pilot - Blind-Side Gate/03 Review Records/Oliver's Email Feedback on V2.md#olivers-email>), a clean pass through a boundary gate triggered both the scoring and ball-out rules. When can a coach let ordinary play continue, and when would they have to invent a rule?
+2. **B1 · What must players understand before the first round?** Oliver accepted PC-101. If PC-107 kept the line rule but dropped the counterattack, could a first-time parent coach explain it in under a minute? What must the coach say or demonstrate for players to know when to continue, replay or rotate? What can wait until the first stoppage?
+3. **C5 · Which decision must stay with the player?** With a blue bib and space ahead, PC-105 lets the receiver attack and score. PC-103 rules it out. If the aim is to choose whether to attack or keep possession, does losing that choice always require a change? How would a different learning objective or age band affect the judgement?
 
-**Working conclusion.** The criteria look useful for diagnosis. Before relying on a verdict to approve or block a drill, we need evidence that the reviewer can consistently distinguish an optional clarification from a necessary change. With one response per condition per drill, three drill families and AI-only scoring, this pilot cannot separate the effect of wording from variation in how the model applied it. These questions remain open.
+## Working conclusion
+
+**The criteria look useful for diagnosis.** With them, the reviewer explained more known problems and proposed more plausible repairs, yet agreed with Oliver on fewer drills. It could describe a lost tactical choice without recommending a change, or reject a drill while missing Oliver’s reason. We still need evidence that it can reliably decide when a coach must change a drill.
+
+All ten drills came from three families in **U11–U14**, with seven labelled Moderate and three Basic. Other age bands and difficulty levels remain untested. With one response per drill in each condition and AI-only scoring of the reports, we cannot tell how much the findings depend on the wording of the criteria, variation between responses or the scoring judgements.
+
+The [proposed test on unseen drills](<../05 Follow-up Studies.md>) combines Oliver’s Hard Set of rejected generator drafts with fresh drafts he accepts. Can the reviewer spot hidden ways to succeed without scanning and recognise when a short briefing leaves players unsure what to do? We will compare decisions and reasons separately so a matching verdict cannot hide a missed problem.

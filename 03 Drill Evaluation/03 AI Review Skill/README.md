@@ -11,7 +11,7 @@ Can an AI identify the same reason a coach would change a drill, and suggest a r
 | Understand a judgement | [14 criteria](<01 Review Standards/Drill Review Rubric v0.2.md>) · [Severity and decision rules](<01 Review Standards/Severity and Decision Rules.md>) |
 | Try a repair on a copy | [Revision workflow](<02 Review Skill/football-eyeq-review/references/Review Workflow.md>) |
 | Check how the pilot was run | [Collection protocol v1](<04 Easy Set Evaluation/Test Protocol.md>) · [AI scoring amendment v1.1](<04 Easy Set Evaluation/AI Scoring Protocol.md>) |
-| Plan the next study | [Revisions, diagnostic agents and unseen drills](<05 Follow-up Studies.md>) |
+| Plan the next study | [Easy Set repeats, Hard Set testing and repair studies](<05 Follow-up Studies.md>) |
 
 ## Review one new drill
 
@@ -44,10 +44,16 @@ python3 prepare.py new-run
 
 Open `Local runs/new-run/Start here.md` under the chosen name. Use one clean chat per message, with no access to the project, prior conversations, skill, results or answer key. Keep model and settings fixed. Preserve the first response. Only the second block adds the ten coaching criteria. The full reports and session records stay local.
 
-**Scorer materials contain answers.** Use the [coach record](<../02 Self-Check vs Independent Review/03 Review Outputs/Run Log.md#coach-record>), [scoring key](<04 Easy Set Evaluation/Ground Truth.md>) and [calibration examples](<03 Defect Library/Calibration Examples.md>) outside the review environment. The ten original drafts remain in their existing folder. Deliberately planted cases measure calibration. Oliver's unseen generator drafts will test agreement on new examples.
+**Scorer materials contain answers.** Use the [coach record](<../02 Self-Check vs Independent Review/03 Review Outputs/Run Log.md#coach-record>), [scoring key](<04 Easy Set Evaluation/Ground Truth.md>) and [calibration examples](<03 Defect Library/Calibration Examples.md>) outside the review environment. The ten original drafts remain in their existing folder.
+
+## From the Easy Set to unseen drills
+
+Repeating the Easy Set checks whether the reviewer reaches the same decisions for the same reasons. The [follow-up studies](<05 Follow-up Studies.md>) also propose testing the full skill in Review Only mode, then freezing the method before reviewing new drill families. The [discussion questions](<04 Easy Set Evaluation/README.md#three-questions-for-discussion>) use familiar examples so the new drafts can stay unseen.
+
+Oliver’s Hard Set contains drafts he rejects. Ask for accepted drafts from the same batch to measure how often the reviewer would reject a usable drill. Compare the coaching verdict and the reason separately. Keep publication checks and later repairs out of that comparison.
 
 ## Design sources
 
-The [original rubric](<../01 Pilot - Blind-Side Gate/01 Review Inputs/Football EyeQ Plastic-Cone Drill Review Rubric v0.1.md>) and [pilot workflow](<../Football EyeQ Drill Review and Revision Workflow.md>) remain available for comparison. Oliver's [standards v1.1](<../../02 Research and References/Materials from Oliver/03_Football_EyeQ_Plastic_Drill_Generation_Standards_v1.1.md>) govern drill requirements. His written follow-up, points 1–9 and 18–20, sets the coaching labels and next test.
+The [original rubric](<../01 Pilot - Blind-Side Gate/01 Review Inputs/Football EyeQ Plastic-Cone Drill Review Rubric v0.1.md>) and [pilot workflow](<../Football EyeQ Drill Review and Revision Workflow.md>) remain available for comparison. Oliver's [standards v1.1](<../../02 Research and References/Materials from Oliver/03_Football_EyeQ_Plastic_Drill_Generation_Standards_v1.1.md>) govern drill requirements. His second written feedback confirms the Easy Set judgements (points 1–9 and 18–20) and describes the Hard Set comparison (points 10–17).
 
 The stopping rule, grouped findings and checks for regressions adapt ideas from [the Claude Code team's review process](https://claude.dev/blog/solving-code-review-at-anthropic/). The isolated trials and assessment of both unwanted rejections and missed problems draw on [Anthropic's evaluation guide](https://www.anthropic.com/research/demystifying-evals-for-ai-agents). The football thresholds and experimental choices here remain proposals to test.
